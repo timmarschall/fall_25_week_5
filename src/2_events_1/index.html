@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Event inspector</title>
+    <link rel="stylesheet" href="styles.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <main class="container">
+      <h1>Event inspector</h1>
+
+      <section class="pick-events">
+        <div class="label">Events to capture (check to enable)</div>
+        <form id="eventsForm" class="events-form">
+          <label>
+            <input type="checkbox" name="click" checked />
+            Click / Double-click
+          </label>
+          <label>
+            <input type="checkbox" name="mousemove" checked /> Mouse move
+          </label>
+          <label>
+            <input type="checkbox" name="contextmenu" checked /> Right-click /
+            Context menu
+          </label>
+          <label
+            ><input type="checkbox" name="keydown" checked /> Keyboard (key
+            down/up)</label
+          >
+          <label>
+            <input type="checkbox" name="touch" checked />
+            Touch events
+          </label>
+          <label>
+            <input type="checkbox" name="resize" checked /> Window resize /
+            scroll
+          </label>
+          <label
+            ><input type="checkbox" name="focus" checked /> Focus / Blur / Input
+          </label>
+        </form>
+        <p class="hint">
+          Tip: uncheck any event types you don't want to see. This keeps the
+          output readable for beginners.
+        </p>
+      </section>
+
+      <section class="status">
+        <div class="label">Last event</div>
+        <div id="lastEvent" class="value">(no events yet)</div>
+      </section>
+
+      <section class="events">
+        <div class="label">Recent events</div>
+        <ul id="eventsList" class="list" aria-live="polite"></ul>
+      </section>
+
+      <section class="controls">
+        <button id="clearBtn">Clear</button>
+        <small
+          >Try clicking, double-clicking, moving the mouse, pressing keys,
+          scrolling, resizing the window, touching (on touch devices), focusing
+          the input below, etc.</small
+        >
+      </section>
+
+      <section class="demo">
+        <label for="demoInput">Demo input (focus/blur/key events):</label>
+        <input id="demoInput" placeholder="Type here" />
+      </section>
+
+      <button onclick="someFunctionDefinedInMyJS(event)">
+        My Example Button
+      </button>
+    </main>
+  </body>
+</html>

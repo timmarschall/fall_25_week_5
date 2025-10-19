@@ -2,4 +2,5 @@
   "editor.formatOnSave": true,
   "editor.defaultFormatter": "esbenp.prettier-vscode",
   "eslint.enable": true,
+  "liveServer.settings.port": 5501
 }
