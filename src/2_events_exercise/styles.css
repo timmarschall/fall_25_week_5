@@ -1,0 +1,12 @@
+.added-to-cart-button.is-added {
+  background-color: greenyellow;
+}
+
+.added-to-cart-button {
+  background-color: #111111;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  cursor: pointer;
+  border-radius: 2rem;
+}
